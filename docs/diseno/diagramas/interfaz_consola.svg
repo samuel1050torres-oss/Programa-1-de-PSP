@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1500" viewBox="0 0 900 1500">
+<rect width="900" height="1500" fill="#f1f5f9"/>
+<text x="40" y="48" font-family="Arial" font-size="27" font-weight="bold" fill="#172033">PSP0 · Diseño de interfaz de consola</text>
+<text x="40" y="75" font-family="Arial" font-size="15" fill="#475569">Programa 1 — Prototipos de salida esperada</text>
+<text x="40" y="120" font-family="Arial" font-size="19" font-weight="bold" fill="#172033">01 · Ejecución exitosa</text>
+<rect x="40" y="134" width="820" height="230" rx="10" fill="#111827"/>
+<circle cx="60" cy="151" r="5" fill="#ef4444"/>
+<circle cx="78" cy="151" r="5" fill="#eab308"/>
+<circle cx="96" cy="151" r="5" fill="#22c55e"/>
+<text x="60" y="183" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">PSP0 - PROGRAMA 1</text>
+<text x="60" y="206" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Media y desviación estándar</text>
+<text x="60" y="229" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="60" y="252" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Archivo: columna1_tamano_proxy.txt</text>
+<text x="60" y="275" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Cantidad de datos : 10</text>
+<text x="60" y="298" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Media             : 550.60</text>
+<text x="60" y="321" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Desv. estándar    : 572.03</text>
+<text x="60" y="344" font-family="Consolas, monospace" font-size="16" fill="#86efac" xml:space="preserve">Proceso finalizado correctamente.</text>
+<text x="40" y="396" font-family="Arial" font-size="19" font-weight="bold" fill="#172033">02 · Solicitud de ruta</text>
+<rect x="40" y="410" width="820" height="230" rx="10" fill="#111827"/>
+<circle cx="60" cy="427" r="5" fill="#ef4444"/>
+<circle cx="78" cy="427" r="5" fill="#eab308"/>
+<circle cx="96" cy="427" r="5" fill="#22c55e"/>
+<text x="60" y="459" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">PSP0 - PROGRAMA 1</text>
+<text x="60" y="482" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="60" y="505" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Ingrese la ruta del archivo:</text>
+<text x="60" y="528" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">datos/columna2_horas.txt</text>
+<text x="60" y="551" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="60" y="574" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Cantidad de datos : 10</text>
+<text x="60" y="597" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Media             : 60.32</text>
+<text x="60" y="620" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Desv. estándar    : 62.26</text>
+<text x="40" y="672" font-family="Arial" font-size="19" font-weight="bold" fill="#172033">03 · Archivo inexistente</text>
+<rect x="40" y="686" width="820" height="230" rx="10" fill="#111827"/>
+<circle cx="60" cy="703" r="5" fill="#ef4444"/>
+<circle cx="78" cy="703" r="5" fill="#eab308"/>
+<circle cx="96" cy="703" r="5" fill="#22c55e"/>
+<text x="60" y="735" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">PSP0 - PROGRAMA 1</text>
+<text x="60" y="758" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="60" y="781" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Ingrese la ruta del archivo:</text>
+<text x="60" y="804" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">datos/archivo.txt</text>
+<text x="60" y="827" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="60" y="850" font-family="Consolas, monospace" font-size="16" fill="#fca5a5" xml:space="preserve">ERROR: No se encontró el archivo.</text>
+<text x="60" y="873" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Verifique la ruta ingresada.</text>
+<text x="40" y="948" font-family="Arial" font-size="19" font-weight="bold" fill="#172033">04 · Valor no numérico</text>
+<rect x="40" y="962" width="820" height="230" rx="10" fill="#111827"/>
+<circle cx="60" cy="979" r="5" fill="#ef4444"/>
+<circle cx="78" cy="979" r="5" fill="#eab308"/>
+<circle cx="96" cy="979" r="5" fill="#22c55e"/>
+<text x="60" y="1011" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">PSP0 - PROGRAMA 1</text>
+<text x="60" y="1034" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="60" y="1057" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Archivo: datos/invalidos.txt</text>
+<text x="60" y="1080" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="60" y="1103" font-family="Consolas, monospace" font-size="16" fill="#fca5a5" xml:space="preserve">ERROR: Línea 3: "abc" no es un número real.</text>
+<text x="60" y="1126" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Ingrese un número válido.</text>
+<text x="40" y="1224" font-family="Arial" font-size="19" font-weight="bold" fill="#172033">05 · Datos insuficientes</text>
+<rect x="40" y="1238" width="820" height="230" rx="10" fill="#111827"/>
+<circle cx="60" cy="1255" r="5" fill="#ef4444"/>
+<circle cx="78" cy="1255" r="5" fill="#eab308"/>
+<circle cx="96" cy="1255" r="5" fill="#22c55e"/>
+<text x="60" y="1287" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">PSP0 - PROGRAMA 1</text>
+<text x="60" y="1310" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="60" y="1333" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">Archivo: datos/uno.txt</text>
+<text x="60" y="1356" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve"></text>
+<text x="60" y="1379" font-family="Consolas, monospace" font-size="16" fill="#fca5a5" xml:space="preserve">ERROR: Se necesitan al menos 2 datos</text>
+<text x="60" y="1402" font-family="Consolas, monospace" font-size="16" fill="#e2e8f0" xml:space="preserve">para calcular la desviación estándar.</text>
+</svg>

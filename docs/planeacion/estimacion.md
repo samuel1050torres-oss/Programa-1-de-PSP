@@ -1,0 +1,9 @@
+Fase | Minutos
+Planeación | 30
+Diseño | 50
+Código | 90
+Compilación | 15
+Pruebas | 60
+Postmortem | 25
+Contingencia | 27
+Total | 297

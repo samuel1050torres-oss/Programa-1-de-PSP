@@ -1,0 +1,17 @@
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\bin\Debug\net9.0\Programa1.Estadistica.exe
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\bin\Debug\net9.0\Programa1.Estadistica.deps.json
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\bin\Debug\net9.0\Programa1.Estadistica.runtimeconfig.json
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\bin\Debug\net9.0\Programa1.Estadistica.runtimeconfig.dev.json
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\bin\Debug\net9.0\Programa1.Estadistica.dll
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\bin\Debug\net9.0\Programa1.Estadistica.pdb
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\Programa1.Estadistica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\Programa1.Estadistica.AssemblyInfoInputs.cache
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\Programa1.Estadistica.AssemblyInfo.cs
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\Programa1.Estadistica.csproj.CoreCompileInputs.cache
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\Programa1.Estadistica.sourcelink.json
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\Programa1.Estadistica.dll
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\refint\Programa1.Estadistica.dll
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\Programa1.Estadistica.pdb
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\Programa1.Estadistica.genruntimeconfig.cache
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\ref\Programa1.Estadistica.dll
+C:\Users\APRENDIZ.41BOGUNIFORESC8\Desktop\psp0-programa1-media-desviacion\src\Programa1.Estadistica\obj\Debug\net9.0\Programa.5FFD57D7.Up2Date
